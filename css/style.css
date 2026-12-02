@@ -1,0 +1,22 @@
+body{
+ min-height: 100vh;
+}
+header{
+    background-color: rgb(14, 14, 231);
+    position: relative;
+    min-height: 30vh;
+}
+main {
+    background-color: aliceblue;
+    position: relative;
+    min-height: 50vh;
+}
+footer {
+    background-color: rgb(14, 14, 231);
+    position: relative;
+    min-height: 20vh;
+}
+
+footer a{
+    color: white;
+}
